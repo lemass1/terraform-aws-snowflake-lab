@@ -1,0 +1,14 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+crash.log
+*.tfvars
+*.tfvars.json
+
+# OS / Editor files
+.DS_Store
+.idea/
+.vscode/
+
